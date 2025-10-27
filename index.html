@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mon site simple</title>
+</head>
+<body>
+  <h1>Bienvenue !</h1>
+  <p id="texteACopier">Ceci est le texte à copier.</p>
+  <button onclick="copierTexte()">Copier le texte</button>
+
+  <script>
+    function copierTexte() {
+      const texte = document.getElementById('texteACopier').innerText;
+      navigator.clipboard.writeText(texte).then(() => {
+        alert('Texte copié !');
+      });
+    }
+  </script>
+</body>
+</html>
